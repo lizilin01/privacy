@@ -23,14 +23,10 @@ The App uses system frameworks provided by Apple, including SwiftUI, UIKit, Foun
 
 Among them, Vision is used on your device for similar photo comparison, screenshot text recognition, and scene classification.
 
-## 3. Third-Party Online Services
-
-After you give your consent, “AI Analysis” on the Cleanup page calls DeepSeek's API over the network to generate report text. This is an online service, not a software component distributed with the App, and therefore open-source licenses do not apply to it. For information on how the related data is processed, see the Memslide Privacy Policy.
-
-## 4. Map Data and Image Assets in the App
+## 3. Map Data and Image Assets in the App
 
 The App includes outline and coordinate data used to draw the footprint map and the year report map, as well as sample images used on the onboarding pages. These files do not come with any third-party license or source information in the project. They are not open-source code libraries. If they contain materials from third parties, attribution should be added in accordance with the license requirements of their sources.
 
-## 5. Contact Us
+## 4. Contact Us
 
 If you have any questions about this document, please send an email to: 13033838066@163.com
