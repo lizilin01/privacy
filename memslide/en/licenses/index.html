@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memslide Open-source licenses</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0 auto;
+      max-width: 720px;
+      padding: 32px 20px 64px;
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      color: #1d1d1f;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 0.5rem; }
+    .meta { color: #6e6e73; margin-bottom: 2rem; }
+    h2 { font-size: 1.2rem; margin: 2rem 0 0.75rem; }
+    p, li { margin: 0.6rem 0; }
+    ul { padding-left: 1.25rem; }
+    a { color: #0066cc; }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f5f5f7; background: #1c1c1e; }
+      .meta { color: #a1a1a6; }
+      a { color: #6ab0ff; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Memslide Open-source licenses</h1>
+  <p class="meta">Effective date: December 30, 2026<br>Developer: Zilin Li<br>Contact email: <a href="mailto:13033838066@163.com">13033838066@163.com</a></p>
+  <nav><a href="../">Privacy Policy</a><a href="../terms/">Terms of Use</a><a href="./">Open-source licenses</a><a href="../../licenses/" lang="zh-Hans" hreflang="zh-Hans">中文</a></nav>
+  <p>This document lists the third-party components used by “Memslide” (hereinafter referred to as “the App”) and information about their licenses.</p>
+  <h2>1. Third-Party Open-Source Libraries</h2>
+  <p>After checking the project for the current version, the App does not include any third-party open-source libraries:</p>
+  <ul>
+    <li>It does not use Swift Package Manager dependencies, and the project has no Package.resolved file.</li>
+    <li>It does not use CocoaPods or any other third-party dependency management tool.</li>
+    <li>It does not link any third-party frameworks or static libraries.</li>
+    <li>It does not include any third-party font files; the interface uses system fonts.</li>
+  </ul>
+  <p>Therefore, there are currently no third-party open-source license texts that need to be included with the App. If third-party open-source libraries are introduced in the future, we will add their names, versions, and licenses to this page.</p>
+  <h2>2. Apple System Frameworks</h2>
+  <p>The App uses system frameworks provided by Apple, including SwiftUI, UIKit, Foundation, Photos, PhotosUI, Vision, AVFoundation, AVKit, CoreLocation, CoreGraphics, ImageIO, CryptoKit, StoreKit, CloudKit, SwiftData, WidgetKit, and others. These frameworks are part of iOS and are provided under the Apple Developer Program License Agreement. They are not third-party open-source components.</p>
+  <p>Among them, Vision is used on your device for similar photo comparison, screenshot text recognition, and scene classification.</p>
+  <h2>3. Third-Party Online Services</h2>
+  <p>After you give your consent, “AI Analysis” on the Cleanup page calls DeepSeek's API over the network to generate report text. This is an online service, not a software component distributed with the App, and therefore open-source licenses do not apply to it. For information on how the related data is processed, see the Memslide Privacy Policy.</p>
+  <h2>4. Map Data and Image Assets in the App</h2>
+  <p>The App includes outline and coordinate data used to draw the footprint map and the year report map, as well as sample images used on the onboarding pages. These files do not come with any third-party license or source information in the project. They are not open-source code libraries. If they contain materials from third parties, attribution should be added in accordance with the license requirements of their sources.</p>
+  <h2>5. Contact Us</h2>
+  <p>If you have any questions about this document, please send an email to: <a href="mailto:13033838066@163.com">13033838066@163.com</a></p>
+</body>
+</html>
